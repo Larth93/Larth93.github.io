@@ -1,89 +1,150 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" id="top">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0f1021">
-<meta name="referrer" content="no-referrer">
-<meta name="description" content="Браузер Verra для Windows x64. Скачать актуальную версию или обновить Verra 2.2 и 2.2.1 с сохранением профиля.">
-<title>Скачать Verra для Windows</title>
-<style>
-*{box-sizing:border-box}html{background:#0b0c19;color:#fcfaff;font:16px/1.55 "Segoe UI",system-ui,sans-serif}
-body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;position:relative;isolation:isolate;background:radial-gradient(ellipse at 50% 30%,#44327855,transparent 58%),linear-gradient(180deg,#0d0e20,#15172e 56%,#0a0a15)}
-.sky{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
-main{width:min(610px,calc(100% - 40px));text-align:center;padding:56px 0 42px}
-h1{display:flex;align-items:center;justify-content:center;gap:.18em;margin:0 0 12px;font-size:clamp(64px,11vw,100px);font-weight:620;letter-spacing:-.06em;line-height:1.07}
-h1 svg{width:.9em;filter:drop-shadow(0 10px 24px #957aff43)}
-p{margin:0;color:#d4d4ec;text-wrap:pretty}#info{font-size:17px}
-a{color:#d0c3ff;text-underline-offset:4px}a:hover{color:white}a:focus-visible,summary:focus-visible{outline:3px solid #96ebff;outline-offset:5px}
-.download{display:inline-flex;align-items:center;justify-content:center;gap:14px;border-radius:16px;padding:17px 33px;margin:29px 0 17px;background:#f4f1ff;color:#211b3c;font-size:19px;font-weight:650;text-decoration:none;box-shadow:0 14px 42px #7050ff46;transition:transform .18s,background .18s}
-.download:hover{color:#211b3c;background:white;transform:translateY(-2px)}
-.note{font-size:14px;color:#b5b5d2}.patch{margin:46px auto 28px;padding:24px 26px 26px;border:1px solid #ffffff25;background:#17172fe6;border-radius:24px;text-align:left;box-shadow:0 12px 48px #06061150}
-h2{font-weight:610;font-size:20px;letter-spacing:-.025em;margin:0 0 7px}.patch p{font-size:15px;line-height:1.55}
-.patch a{display:inline-flex;align-items:center;gap:10px;font-weight:610;font-size:15px;margin-top:16px;text-decoration:none;color:#d5c9ff}
-.patch a:hover{text-decoration:underline;color:white}details{margin-top:24px;font-size:14px;color:#bdbdd8}
-summary{cursor:pointer;width:fit-content;margin:auto}details p{margin:12px auto}code{display:block;color:#a6e2fc;font-size:12px;overflow-wrap:anywhere}
-@media(max-width:500px){main{padding:42px 0 32px}.patch{margin-top:34px;padding:20px}.download{width:100%}#info{font-size:15px}}
-@media(prefers-reduced-motion:reduce){.download,.download:hover{transform:none;transition:none}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a12">
+  <title>Verra — скачать браузер для Windows</title>
+  <meta name="description" content="Скачай Verra для Windows x64. Живые обои, сон вкладок, встроенная блокировка рекламы и автоматические обновления.">
+  <link rel="canonical" href="https://larth93.github.io/verra/">
+  <meta property="og:url" content="https://larth93.github.io/verra/">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Verra — браузер под тебя">
+  <meta property="og:description" content="Живые обои, сон вкладок и блокировка рекламы. Скачай актуальную версию для Windows x64.">
+  <meta property="og:image" content="https://larth93.github.io/verra/valley.png">
+  <meta property="og:image:alt" content="Стартовая страница Verra с темой «Синяя долина»">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./verra.css">
+  <script defer src="./verra.js"></script>
 </head>
 <body>
-<svg class="sky" aria-hidden="true" viewBox="0 0 1500 920" preserveAspectRatio="xMidYMid slice">
-<defs>
- <linearGradient id="wave"><stop stop-color="#809cff"/><stop offset=".42" stop-color="#8982ff" stop-opacity=".1"/><stop offset=".63" stop-color="#aa79ff" stop-opacity=".15"/><stop offset="1" stop-color="#ec96ff"/></linearGradient>
- <filter id="blur" x="-35%" y="-70%" width="170%" height="240%"><feGaussianBlur stdDeviation="13"/></filter>
- <path id="arc" d="M-50 180C330 583 421 712 866 594S1440 190 1660 359"/>
- <pattern id="stars" width="370" height="319" patternUnits="userSpaceOnUse" fill="#e1dcff"><circle cx="66" cy="142" r=".8"/><circle cx="226" cy="36" r=".65"/><circle cx="319" cy="253" r="1.25"/><circle cx="153" cy="285" r=".6"/><circle cx="320" cy="119" r=".6"/></pattern>
-</defs>
-<path fill="url(#stars)" opacity=".38" d="M0 0h1500v920H0z"/>
-<g fill="none" stroke="url(#wave)">
-<use href="#arc" stroke-width="24" opacity=".34" filter="url(#blur)"/><use href="#arc" stroke-width="2" opacity=".75"/>
-<use href="#arc" y="24" stroke-width="4" opacity=".22"/><use href="#arc" y="42" stroke-width="1" opacity=".57"/>
-<use href="#arc" transform="translate(0 200) scale(1 .87)" stroke-width="12" opacity=".48" filter="url(#blur)"/>
-<use href="#arc" transform="translate(0 200) scale(1 .87)" stroke-width="1.6" opacity=".73"/>
-</g></svg>
-<main>
-<h1><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 72" fill="none">
-<defs>
-  <linearGradient id="l" x1="5" y1="8" x2="37" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#f2d4ff"/><stop offset=".5" stop-color="#ba96ff"/><stop offset="1" stop-color="#6551ef"/></linearGradient>
-  <linearGradient id="r" x1="66" y1="3" x2="31" y2="66" gradientUnits="userSpaceOnUse"><stop stop-color="#95f2ff"/><stop offset=".43" stop-color="#85b9ff"/><stop offset=".84" stop-color="#ae94ff"/><stop offset="1" stop-color="#d0a6ff"/></linearGradient>
-</defs>
-<path fill="url(#l)" d="M1 7Q0 4 3.5 4H17Q24 4 27.5 11.5L47 53 38.5 68Q30 68 27 61.2Z"/>
-<path fill="url(#r)" d="M29 64C33.5 65.5 36 58 38.5 52.7L57 11Q60 4 67.5 4H77Q80.5 4 79 7L53 61Q49 69 40 69H37Q32 69 29 64Z"/>
-</svg>Verra</h1>
-<p id="info">Браузер для Windows x64 &nbsp;·&nbsp; <span id="version">2.3.0</span></p>
-<a class="download" href="./releases/2.3.0/Verra.exe" download="Verra.exe" id="download"><svg width="23" height="23" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Скачать Verra</a>
-<p class="note"><span id="size">20,2 МБ</span> &nbsp;·&nbsp; Автообновления включены</p>
-<section class="patch">
-<h2>Уже есть Verra 2.2 или 2.2.1?</h2>
-<p>Сохраните работу и закройте все окна Verra. Скачайте и запустите патч один раз. Он обновит браузер до 2.3.0 и сохранит профиль. Открывайте Verra привычным значком.</p>
-<a href="./releases/2.3.0/Verra-Patch.exe" download="Verra-Patch-2.3.0.exe">Скачать патч &nbsp;·&nbsp; 2,1 МБ <span aria-hidden="true">↓</span></a>
-</section>
-<p class="note">Для работы нужен <a href="https://developer.microsoft.com/microsoft-edge/webview2/">Microsoft Edge WebView2 Runtime</a>.</p>
-<details><summary>Как работают обновления</summary>
-<p>Verra проверяет версию при запуске и каждые шесть часов. Новый выпуск загружается в фоне. После проверки подписи выпуска и контрольной суммы браузер установит его при выходе.</p>
-<p>Управление и ручная проверка доступны в разделе «Настройки → Браузер → Обновления Verra».</p>
-<p>SHA-256 браузера<code id="digest">9eaf290c22c7b56e8365d6dfa375c5f64c743d9c5a628cf7916fb804de1bae57</code></p>
-<p>SHA-256 патча<code>6ec293e637c3aec92a1dd8fba3bd55e1832ebe1c977897afdd7bc05a2b218c9d</code></p>
-</details>
-</main>
-<script>
-async function current(){
- const raw=s=>Uint8Array.from(atob(s),x=>x.charCodeAt(0));
- const response=await fetch('./stable.json',{cache:'no-store',credentials:'omit',redirect:'error'});
- if(!response.ok)throw Error('offline');
- const envelope=await response.json();
- const key=await crypto.subtle.importKey('raw',raw('BMNpNjFTBQtBupD88sRV6RhE62N+QN+tms39f8anZM70et67+AS2/yY4YErEUMujN5qqBElO8EgMpb/O/QNMtxw='),{name:'ECDSA',namedCurve:'P-256'},false,['verify']);
- if(!await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},key,raw(envelope.signature),new TextEncoder().encode(envelope.payload)))throw Error('signature');
- const r=JSON.parse(envelope.payload);
- if(r.app!=='verra'||r.target!=='windows-x64'||r.channel!=='stable'||r.partBytes!==0||!/^\d{1,6}\.\d{1,6}\.\d{1,6}$/.test(r.version)||!/^[a-f0-9]{64}$/.test(r.sha256)||!Number.isSafeInteger(r.bytes)||r.bytes<4096||r.bytes>67108864)throw Error('format');
- const get=id=>document.getElementById(id);
- get('version').textContent=r.version;
- get('size').textContent=(r.bytes/1048576).toLocaleString('ru-RU',{minimumFractionDigits:1,maximumFractionDigits:1})+' МБ';
- get('download').href='./releases/'+r.version+'/Verra.exe';
- get('digest').textContent=r.sha256;
-}
-current().catch(()=>{ /* The direct 2.3.0 links still work offline from the feed. */ });
-</script>
-</body></html>
+  <a class="skip" href="#download">К скачиванию</a>
+  <header>
+    <div class="wrap bar">
+      <a class="wordmark" href="#top" aria-label="Verra, в начало"><img src="./mark.svg" width="36" height="32" alt="">Verra</a>
+      <nav aria-label="На странице">
+        <a href="#features">Возможности</a>
+        <a href="#release">Что нового</a>
+        <a href="#help">Помощь</a>
+      </nav>
+      <a class="quick" data-exe href="./releases/2.3.2/Verra.exe" download="Verra.exe">
+        Скачать
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
+      </a>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="headline">
+      <div class="sky" aria-hidden="true"></div>
+      <div class="wrap lead">
+        <div class="intro">
+          <a class="badge" href="#release">
+            <span class="dot"></span>
+            <span>Версия <span data-version>2.3.2</span></span>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+          </a>
+          <h1 id="headline">Браузер<br><span>под тебя.</span></h1>
+          <p>Поставь видео на фон, настрой кнопки и&nbsp;анимации. Verra блокирует рекламу и&nbsp;усыпляет вкладки, пока ты ими не&nbsp;пользуешься.</p>
+          <div class="action">
+            <a id="download" data-exe href="./releases/2.3.2/Verra.exe" download="Verra.exe">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 1h10v10H1zm12 0h10v10H13zM1 13h10v10H1zm12 0h10v10H13z"/></svg>
+              Скачать для Windows
+            </a>
+            <div class="meta">Windows x64 <b>·</b> <span id="size">20,2 МБ</span> <b>·</b> .exe</div>
+          </div>
+          <div id="fallback" role="status" hidden>Не удалось проверить обновления. Доступна версия <span data-version>2.3.2</span>. <button type="button" id="retry">Повторить</button></div>
+          <noscript><p>Для проверки новой версии включи JavaScript. Здесь доступна Verra 2.3.2.</p></noscript>
+        </div>
+        <figure aria-label="Снимки браузера Verra">
+          <a class="screen" href="./valley.png" aria-label="Увеличить снимок браузера">
+            <img id="preview" src="./valley.png" width="1440" height="900" alt="Стартовая страница с темой «Синяя долина» и панелью любимых сайтов" fetchpriority="high">
+            <span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span>
+          </a>
+          <figcaption hidden>
+            <div class="chooser" role="group" aria-label="Выбери снимок">
+              <button type="button" aria-pressed="true" data-photo="./valley.png">Стартовая</button>
+              <button type="button" aria-pressed="false" data-photo="./glow.png" data-alt="Тема «Сияние» с прозрачной строкой поиска">Только поиск</button>
+              <button type="button" aria-pressed="false" data-photo="./motion.png" data-alt="Панель настройки анимаций в режиме «Максимум»">Анимации</button>
+            </div>
+            <span class="sr" id="photo-status" role="status"></span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="wrap features" id="features" aria-label="Возможности Verra">
+      <article>
+        <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M27.9 19.2A12.6 12.6 0 0 1 12.8 4a12.3 12.3 0 1 0 15.1 15.2Z"/><path d="M22 4v7m-3.5-3.5h7M28 12v3m-1.5-1.5h3"/></svg>
+        <h2>Сон вкладок</h2>
+        <p>Через 15 минут простоя вкладки засыпают. Это может освободить часть оперативной памяти.</p>
+      </article>
+      <article>
+        <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16 3 27 7v7c0 6.7-4.1 11.6-11 15-6.9-3.4-11-8.3-11-15V7Z"/><path d="m11 15 3.5 3.5L21.5 12"/></svg>
+        <h2>Блокировка рекламы</h2>
+        <p>Verra скрывает баннеры и блокирует трекеры. Любой сайт можно добавить в исключения.</p>
+      </article>
+      <article>
+        <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M4 8h4m6 0h14M4 16h14m6 0h4M4 24h7m6 0h11"/><circle cx="11" cy="8" r="3"/><circle cx="21" cy="16" r="3"/><circle cx="14" cy="24" r="3"/></svg>
+        <h2>Свой стиль</h2>
+        <p>Сделай поиск прозрачным, выбери GIF или видео для фона и задай скорость анимаций.</p>
+      </article>
+      <article>
+        <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M7 7h5a4 4 0 1 1 8 0h5v6a4 4 0 1 1 0 8v5a2 2 0 0 1-2 2h-5a4 4 0 1 0-8 0H6a2 2 0 0 1-2-2v-5a4 4 0 1 0 0-8V9a2 2 0 0 1 2-2Z"/></svg>
+        <h2>Расширения</h2>
+        <p>Устанавливай совместимые расширения из интернет-магазина Chrome прямо в Verra.</p>
+      </article>
+    </section>
+    <div class="wrap lower">
+      <section id="release" aria-labelledby="news-title">
+        <h2 id="news-title">Что нового</h2>
+        <div class="release">
+          <div class="release-head"><img src="./mark.svg" width="28" height="26" alt=""><h3>Verra <span data-version>2.3.2</span></h3></div>
+          <p id="notes">Новый режим «Максимум» в разделе «Настройки → Браузер → Анимации». Плавные переходы вкладок, анимации кнопок, меню и часов, движение фона за курсором. Скорость эффектов регулируется от 70 до 160%.</p>
+          <a data-exe href="./releases/2.3.2/Verra.exe" download="Verra.exe">Скачать Verra <span data-version>2.3.2</span> <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v14m-6-6 6 6 6-6M5 21h14"/></svg></a>
+        </div>
+      </section>
+      <section id="help" aria-labelledby="help-title">
+        <h2 id="help-title">Частые вопросы</h2>
+        <details>
+          <summary>Как запустить Verra?</summary>
+          <p>Скачай Verra.exe, сохрани его в удобной папке и открой двойным щелчком. Браузер работает на 64-разрядной Windows с процессором x64.</p>
+          <p>Если при запуске появится сообщение об отсутствии WebView2, установи <a href="https://developer.microsoft.com/microsoft-edge/webview2/#download-section">Microsoft Edge WebView2 Runtime</a> и снова открой Verra.</p>
+        </details>
+        <details>
+          <summary>Как работает сон вкладок?</summary>
+          <p>Verra приостанавливает работу фоновых страниц. Вернись на вкладку, и она проснётся. Активная вкладка, закреплённые страницы и вкладки со звуком продолжают работать.</p>
+          <p>В разделе «Настройки → Браузер → Сон вкладок» можно изменить время ожидания или отключить сон. Расход памяти зависит от сайтов и работы Windows.</p>
+        </details>
+        <details>
+          <summary>Как получать обновления?</summary>
+          <p>Начиная с версии 2.3.0 Verra проверяет обновления при запуске и каждые шесть часов. Браузер скачивает новую версию в фоне, проверяет подпись выпуска и контрольную сумму файла, затем устанавливает обновление при выходе.</p>
+          <p>Проверить обновления вручную можно в разделе «Настройки → Браузер → Обновления Verra».</p>
+        </details>
+        <details>
+          <summary>Как обновиться с Verra 2.2 или 2.2.1?</summary>
+          <p>Сохрани работу и закрой все окна Verra. Один раз запусти патч до версии 2.3.0. Он сохранит профиль и включит автообновления. Затем открой Verra привычным значком, дождись загрузки новой версии и перезапусти браузер.</p>
+          <p><a href="./releases/2.3.0/Verra-Patch.exe" download="Verra-Patch-2.3.0.exe">Скачать патч до 2.3.0 · 2,1 МБ</a></p>
+        </details>
+        <details>
+          <summary>Как проверить скачанный файл?</summary>
+          <p>Открой PowerShell в папке с файлом и выполни команду <code>Get-FileHash .\Verra.exe</code>. Сравни полученную сумму SHA-256 со значением для своей версии.</p>
+          <p>Verra <span data-version>2.3.2</span><code class="hash" id="digest">b36ac0fb5b1220bc14af36dafad38dca7c3013c7b382fb21cf2946d3392511e4</code></p>
+          <p>Патч до 2.3.0<code class="hash">6ec293e637c3aec92a1dd8fba3bd55e1832ebe1c977897afdd7bc05a2b218c9d</code></p>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap">
+    <a class="wordmark" href="#top"><img src="./mark.svg" width="27" height="24" alt="">Verra</a>
+    <span>Версия <span data-version>2.3.2</span> · Windows x64</span>
+    <a class="up" href="#top">Наверх <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+  </footer>
+  <dialog aria-label="Снимок браузера">
+    <div class="viewer">
+      <div><span id="caption"></span><button type="button" id="close" aria-label="Закрыть"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
+      <img id="large" alt="">
+    </div>
+  </dialog>
+</body>
+</html>
